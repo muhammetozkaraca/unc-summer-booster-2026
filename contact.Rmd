@@ -1,0 +1,50 @@
+---
+title: "Contact & People"
+---
+
+## Faculty
+
+<!-- TODO: confirm and edit this list. Santiago Olivella is inferred from the Perusall course code; add co-instructors. -->
+
+- **[Santiago Olivella](https://www.santiagoolivella.info/)** — Associate Professor, UNC Political Science
+  *Faculty lead, Summer Booster 2026*
+
+<!-- TODO: add co-instructors / faculty involved here, e.g.
+
+- **Name** — Title, UNC Political Science
+  *Role on the program*
+
+-->
+
+## Graduate Student TAs
+
+- **[Audrey Sachleben](https://asachleben.github.io/)** — UNC Political Science
+- **[Muhammet Özkaraca](https://muhammetozkaraca.github.io/)** — UNC Political Science
+
+## Office hours
+
+Office hours run **Tuesdays and Thursdays, 1:00–3:00 PM EST**, on Zoom.
+
+| Day | Zoom | Passcode |
+|---|---|---|
+| Tuesday | [Join Tuesday session](#tuesday-oh-todo) | `XXX` |
+| Thursday | [Join Thursday session](#thursday-oh-todo) | `XXX` |
+
+<!-- TODO: replace #tuesday-oh-todo and #thursday-oh-todo above with the actual Zoom URLs. -->
+
+::: callout
+**How to make the most of office hours.** They are not lectures. Come with specific questions about specific concepts or procedures, and bring the work you have already tried — exercises you attempted, code that didn't run, a definition you can't quite pin down.
+:::
+
+## Perusall
+
+We use [Perusall](https://perusall.com) for shared annotation of the books.
+
+1. Visit [perusall.com](https://perusall.com) and create a free account using your UNC email address.
+2. Enter the course code: **`XXX`**
+
+You should also have received an invitation directly to your UNC email; if not, the course code will let you self-enroll.
+
+## General questions
+
+For program questions that don't fit office hours, email <!-- TODO: contact email -->.

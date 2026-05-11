@@ -1,0 +1,32 @@
+---
+title: "Additional Resources"
+---
+
+A curated list of supplementary materials we recommend dipping into over the summer and during your first year. Nothing here is required — these are pointers in case you'd like to go deeper on a specific topic, or get advice on the broader experience of starting a PhD.
+
+::: callout
+One of the biggest shifts from undergrad to grad school is the volume of independent work. The list below is a starting point — don't hesitate to range further on your own.
+:::
+
+## Professional advice
+
+- **Grad-school advice.** Ben Noble's [advice for students](https://benjaminnoble.org/advice-for-students/) and Tyler Reny's [hidden syllabus](https://www.dropbox.com/scl/fi/t8nvo8lgydo2ymqq7m3mj/hidden_syllabus.pdf?rlkey=u3zd4mcgmvf8f824wqhvvwrrf&e=2&dl=0) are widely-shared and excellent reads for new political science PhDs.
+- **Time and term planning.** The [National Center for Faculty Development & Diversity](https://www.facultydiversity.org/) (NCFDD) has excellent resources on building a term plan and managing your week. UNC has an institutional membership — activate yours through the UNC NCFDD page. <!-- TODO: paste UNC NCFDD activation URL -->
+- **Research design and writing.** Leanne C. Powner, *Empirical Research and Writing: A Political Science Student's Practical Guide* — accessible for free through the UNC Library.
+
+## Further readings — math & statistics
+
+- **[Math Prefresher for Political Scientists (IQSS, Harvard)](https://iqss.github.io/prefresher/Math-Prefresher-for-Political-Scientists.pdf).** A complete PDF of Harvard's long-running prefresher; an excellent companion to the math track.
+- **Math companion videos.** [David Siegel's YouTube channel](https://www.youtube.com/c/DavidSiegelmath) has a video series that complements *A Mathematics Course for Political and Social Research* (M&S).
+- **Linear algebra refresher.** [3Blue1Brown's *Essence of Linear Algebra*](https://www.3blue1brown.com/topics/linear-algebra) is widely loved by graduate students.
+- **Statistics companion videos.** [Khan Academy's statistics units](https://www.khanacademy.org/math/statistics-probability) complement FPP nicely.
+
+## Non-technical summer readings
+
+Approachable books that build intuition for the kinds of questions and methods you'll encounter throughout the program. Light on equations, heavy on insight — perfect for summer reading.
+
+- **Bueno de Mesquita, E., & Fowler, A. (2021).** *Thinking Clearly with Data: A Guide to Quantitative Reasoning and Analysis.* Written explicitly for political science and policy students; an ideal bridge between intuition and the methods sequence. *Difficulty: Easy–Medium.*
+- **Spiegelhalter, D. (2019).** *The Art of Statistics: Learning from Data.* A wide-ranging tour of statistical thinking through real cases, with little notation but plenty of reasoning. *Difficulty: Easy.*
+- **Pearl, J., & Mackenzie, D. (2018).** *The Book of Why: The New Science of Cause and Effect.* An accessible introduction to causal inference and the logic of "why," from one of the field's central figures. *Difficulty: Medium–Hard.*
+
+For R-specific resources, see the [R Track](r.html) page.

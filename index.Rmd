@@ -1,0 +1,53 @@
+---
+title: "About the program"
+---
+
+The **Summer Booster** is an asynchronous, optional study program for incoming political science PhD students at UNC. Across **eight weeks**, we offer three parallel tracks — math, statistics, and R programming — to help you arrive in the fall ready for the methods sequence.
+
+The goal is **familiarity, not mastery**. Get comfortable with the notation and ideas; we will build on them throughout your training.
+
+::: callout
+The tracks are independent of one another. Pick the ones you need and skip what you already know — try a few exercises from a chapter to gauge your comfort level.
+:::
+
+[Download the full syllabus (PDF)](Syllabus.pdf){.btn .btn-primary}
+
+## The three tracks
+
+| Track | What you'll cover | Primary source |
+|---|---|---|
+| **Math** | Sets and notation, algebra, calculus, linear algebra, optimization | **M&S** — Moore & Siegel (2013) |
+| **Statistics** | Experiments, correlation, regression, causal inference | **FPP** — Freedman/Pisani/Purves (2007); **PR** — Rosenbaum (2023) |
+| **R** | Tidyverse, ggplot2, EDA, sampling, hypothesis testing | DataCamp + open online materials |
+
+See the [Readings & Resources](readings.html) page for the week-by-week math and stats schedules, and the [R](r.html) page for the R track.
+
+## Team
+
+**Faculty Lead**
+
+- [Santiago Olivella](https://www.santiagoolivella.info/) — Associate Professor, UNC Political Science
+
+**Graduate TAs**
+
+- [Audrey Sachleben](https://asachleben.github.io/) — UNC Political Science
+- [Muhammet Özkaraca](https://muhammetozkaraca.github.io/) — UNC Political Science
+
+## Office hours
+
+Office hours run every week throughout the program:
+
+- **Tuesdays, 1:00–3:00 PM EST** — [Zoom link](#tuesday-oh-todo)
+- **Thursdays, 1:00–3:00 PM EST** — [Zoom link](#thursday-oh-todo)
+- Meeting passcode: **`XXX`**
+
+Office hours are *not* lectures. Come with specific questions about specific concepts, and bring the work you have already tried (exercises from the textbook chapters, code that didn't run, etc.).
+
+## Perusall
+
+We use [Perusall](https://perusall.com) to read, annotate, and discuss the books together. All three textbooks are available there.
+
+- Sign in (or create a free account) at [perusall.com](https://perusall.com) using your UNC email.
+- Enter course code: **`XXX`**
+
+If you didn't receive an invitation through your UNC email, the course code above will get you in.

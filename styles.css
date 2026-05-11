@@ -1,0 +1,201 @@
+/* UNC Carolina Blue + Navy palette
+   Carolina Blue #4B9CD3 · Navy #13294B · Light blue #C4D8E2 */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap');
+
+:root {
+  --carolina-blue: #4B9CD3;
+  --carolina-blue-dark: #3a85b8;
+  --navy: #13294B;
+  --light-blue: #C4D8E2;
+  --bg-callout: #f4f9fc;
+  --font-sans: "Inter", "Helvetica Neue", Arial, sans-serif;
+  --font-mono: "JetBrains Mono", "Source Code Pro", Consolas, monospace;
+}
+
+body {
+  font-family: var(--font-sans);
+  color: #2b2b2b;
+  line-height: 1.7;
+  font-size: 16.5px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+p { margin-bottom: 1.1rem; }
+
+/* ---- Navbar ---- */
+.navbar,
+.navbar-default,
+.navbar-inverse {
+  background-color: var(--navy) !important;
+  border-color: var(--navy) !important;
+  border-bottom: 4px solid var(--carolina-blue);
+}
+
+.navbar a,
+.navbar .navbar-brand,
+.navbar .navbar-nav .nav-link,
+.navbar-default .navbar-brand,
+.navbar-default .navbar-nav > li > a {
+  color: #ffffff !important;
+  font-weight: 500;
+  letter-spacing: 0.02em;
+}
+
+.navbar .navbar-brand,
+.navbar-default .navbar-brand {
+  font-weight: 700;
+  font-size: 1.3rem;
+  letter-spacing: -0.005em;
+}
+
+.navbar a:hover,
+.navbar .navbar-nav .nav-link:hover,
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-brand:hover {
+  color: var(--carolina-blue) !important;
+}
+
+.navbar .navbar-nav .active > .nav-link,
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:hover,
+.navbar-default .navbar-nav > .active > a:focus {
+  color: var(--carolina-blue) !important;
+  background-color: transparent !important;
+}
+
+/* ---- Links & headings ---- */
+a { color: var(--carolina-blue); text-decoration: none; }
+a:hover { color: var(--navy); text-decoration: underline; }
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-sans);
+  color: var(--navy);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+}
+
+h1.title {
+  font-size: 2.75rem;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  border-bottom: 3px solid var(--carolina-blue);
+  padding-bottom: 0.6rem;
+  margin-bottom: 1.75rem;
+}
+
+h2 {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-top: 2.5rem;
+  padding-bottom: 0.3rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  margin-top: 1.75rem;
+  color: var(--carolina-blue-dark);
+}
+
+h4, h5, h6 {
+  font-weight: 600;
+}
+
+/* ---- Tables ---- */
+table {
+  width: 100%;
+  margin: 1rem 0 1.5rem 0;
+  border-collapse: collapse;
+}
+
+table th {
+  background-color: var(--navy);
+  color: white;
+  padding: 0.75rem 0.9rem;
+  text-align: left;
+  font-weight: 600;
+  font-size: 1rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+table td {
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid #e5e7eb;
+  vertical-align: top;
+}
+
+table tr:nth-child(even) td { background-color: #f8fafc; }
+
+/* ---- Buttons (e.g. syllabus download) ---- */
+.btn-primary,
+a.btn-primary {
+  background-color: var(--carolina-blue) !important;
+  border-color: var(--carolina-blue) !important;
+  color: white !important;
+}
+
+.btn-primary:hover,
+a.btn-primary:hover {
+  background-color: var(--carolina-blue-dark) !important;
+  border-color: var(--carolina-blue-dark) !important;
+  color: white !important;
+}
+
+/* ---- Callout box (Pandoc fenced div) ---- */
+div.callout {
+  border-left: 4px solid var(--carolina-blue);
+  background-color: var(--bg-callout);
+  padding: 1.1rem 1.4rem;
+  margin: 1.75rem 0;
+  border-radius: 4px;
+  color: #2b3a4f;
+}
+
+div.callout p:last-child { margin-bottom: 0; }
+
+/* ---- Floating TOC ---- */
+.tocify {
+  border: 1px solid #e5e7eb;
+  border-radius: 4px;
+}
+
+.tocify .list-group-item.active,
+.tocify .list-group-item.active:hover {
+  background-color: var(--carolina-blue);
+  border-color: var(--carolina-blue);
+  color: white;
+}
+
+.tocify .list-group-item.active.active-non-href {
+  background-color: var(--carolina-blue);
+  color: white;
+}
+
+/* ---- Code blocks ---- */
+pre, code {
+  font-family: var(--font-mono);
+  font-size: 0.88em;
+}
+
+pre {
+  border-radius: 4px;
+  border-left: 3px solid var(--carolina-blue);
+}
+
+/* ---- Footer ---- */
+footer.site-footer {
+  margin-top: 4rem;
+  padding: 2rem 1rem;
+  background-color: #f5f5f5;
+  border-top: 4px solid var(--carolina-blue);
+  text-align: center;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+footer.site-footer a { color: var(--navy); }

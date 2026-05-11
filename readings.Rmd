@@ -1,0 +1,46 @@
+---
+title: "Readings & Resources"
+---
+
+This page collects all reading assignments, books, and supplementary resources for the math and stats tracks. The R track has its own [dedicated page](r.html).
+
+## Required books
+
+### Math track
+- **M&S** — Moore, W. H., & Siegel, D. A. (2013). *A Mathematics Course for Political and Social Research.* Princeton University Press. *Available free through the UNC Library and on Perusall.*
+
+### Statistics track
+- **FPP** — Freedman, D., Pisani, R., & Purves, R. (2007). *Statistics* (4th ed.). W. W. Norton. *Available on Perusall.*
+- **PR** — Rosenbaum, P. R. (2023). *Causal Inference.* MIT Press. *Available on Perusall.*
+
+::: callout
+None of the tracks is required, so none of these books is required reading. If you're skipping a track, you can skip its book.
+:::
+
+## Eight-week schedule — Mathematics
+
+| Week | Topic | Reading |
+|:---:|---|---|
+| 1 | Preliminaries: notation, sets, operators, relations | M&S 1 |
+| 2 | Algebra review | M&S 2 |
+| 3 | Functions and relations | M&S 3 |
+| 4 | Vectors and matrices | M&S 12 (excluding 12.5) |
+| 5 | Vector spaces and systems of equations | M&S 13 |
+| 6 | Eigenvalues, eigenvectors, and matrix decomposition | M&S 14.1 |
+| 7 | Introduction to calculus and rules of differentiation | M&S 5–6 |
+| 8 | Extrema and optimization | M&S 8; 16.1 |
+
+## Eight-week schedule — Statistics
+
+| Week | Topic | Reading |
+|:---:|---|---|
+| 1 | Controlled experiments and observational studies | FPP 1–2 |
+| 2 | Histograms; averages and standard deviations | FPP 3–4 |
+| 3 | Normal approximation; measurement error | FPP 5–6 |
+| 4 | Correlation | FPP 8–9 |
+| 5 | Regression and the regression line | FPP 10–12 |
+| 6 | Tests of significance | FPP 26–29 |
+| 7 | Effects caused by treatments; randomized experiments | PR 1–2 |
+| 8 | Observational studies and adjustments for measured covariates | PR 3–4 |
+
+For external materials — professional advice, math/stats companions, R tutorials — see the [Additional Resources](resources.html) page.

@@ -1,0 +1,18 @@
+## R Markdown build output
+_site/
+*_files/
+*_cache/
+
+## R session
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+
+## OS
+.DS_Store
+Thumbs.db
+
+## Editors
+.vscode/
+.idea/

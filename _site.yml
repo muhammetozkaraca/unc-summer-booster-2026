@@ -1,0 +1,29 @@
+name: "summer-booster-2026"
+output_dir: "_site"
+
+navbar:
+  title: "Summer Booster 2026"
+  left:
+    - text: "Home"
+      href: index.html
+    - text: "Readings & Resources"
+      href: readings.html
+    - text: "R"
+      href: r.html
+    - text: "Additional Resources"
+      href: resources.html
+    - text: "Contact"
+      href: contact.html
+
+output:
+  html_document:
+    theme: cosmo
+    css: styles.css
+    toc: true
+    toc_float:
+      collapsed: false
+      smooth_scroll: true
+    toc_depth: 3
+    highlight: tango
+    include:
+      after_body: footer.html

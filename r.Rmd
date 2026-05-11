@@ -1,0 +1,59 @@
+---
+title: "R Track"
+---
+
+The R track will get you set up with R, RStudio, and the tidyverse — the same tools you will use throughout the methods sequence and most of your training.
+
+## Getting set up
+
+Before starting Week 1, please install the following on your laptop. All three are free.
+
+1. **R** — download the latest version from [cran.r-project.org](https://cran.r-project.org/).
+2. **RStudio Desktop** (now Posit) — free from [posit.co/download/rstudio-desktop](https://posit.co/download/rstudio-desktop/).
+3. **The tidyverse.** Open RStudio and run, in the Console:
+
+```r
+install.packages("tidyverse")
+```
+
+Confirm everything works by running:
+
+```r
+library(tidyverse)
+mtcars |>
+  ggplot(aes(wt, mpg)) +
+  geom_point()
+```
+
+If you see a scatterplot, you're good to go. If anything fails, bring the error message to office hours.
+
+## Eight-week R schedule
+
+| Week | Topic | DataCamp / online materials |
+|:---:|---|---|
+| 1 | Introduction to R | DC 1 |
+| 2 | Introduction to the Tidyverse | DC 2; *Hands-On Programming with R* — R Objects |
+| 3 | Data manipulation and joining with **dplyr** | DC 3, 5 |
+| 4 | Introduction to statistics in R | DC 6 |
+| 5 | Data visualization with **ggplot2** | DC 7; the *ggplot2* book; Posit cheatsheets |
+| 6 | Exploratory data analysis | DC 9 |
+| 7 | Sampling | DC 10 |
+| 8 | Hypothesis testing | DC 11 |
+
+The DataCamp track is **Data Analyst in R** — access details were distributed via your UNC email. *Please don't share the access link.*
+
+## Useful references
+
+- [R for Data Science (2e)](https://r4ds.hadley.nz/) — Wickham, Çetinkaya-Rundel & Grolemund's open textbook; the canonical tidyverse intro.
+- [Hands-On Programming with R](https://rstudio-education.github.io/hopr/) — Garrett Grolemund's free book.
+- [ggplot2: Elegant Graphics for Data Analysis](https://ggplot2-book.org/) — Wickham, Navarro & Pedersen.
+- [Posit cheatsheets](https://posit.co/resources/cheatsheets/) — printable one-pagers for dplyr, ggplot2, lubridate, and more.
+- [Data Science in a Box](https://datasciencebox.org/) — open course materials covering many of the DC topics.
+- [An Introduction to R (CRAN)](https://cran.r-project.org/doc/manuals/r-release/R-intro.pdf) — the official introductory manual from the R Core Team; a solid reference for the basics.
+
+## Tips for getting started
+
+- **Type, don't paste.** Code goes in through your fingers, not your eyes — you'll learn faster typing examples by hand than copy-pasting them.
+- **Save your work.** Keep your code in `.R` scripts or `.Rmd` notebooks so you can return to it. Don't work only in the Console.
+- **Read the error message slowly.** R's errors look intimidating but usually say exactly what went wrong. Paste the exact message into Google — nine times out of ten someone has hit the same one before.
+- **Bring stuck code to office hours.** A 10-second debugging conversation with someone else can save you 45 minutes alone.
